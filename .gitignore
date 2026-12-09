@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+CBIR_Batik_Lengkap_Colab.ipynb
+*.ipynb_checkpoints
+
+# Documentation (local only)
+*.md
+!README.md
+
+# Project data and generated artifacts (large / reproducible)
+dataset/
+metadata/
+features/
+results/
+reports/
+
+# Local/temporary
+.github/modernize/
+.dist/
+.tmp/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets / local config
+.env
+.env.*
+*.pem
+*.key
